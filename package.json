@@ -1,0 +1,11 @@
+{
+  "name": "vm53-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Isolert JSON-dat motor for VM 5.3",
+  "scripts": {
+    "bygg": "node src/bygg_arkiv.js",
+    "oppdater": "node src/oppdater_arkiv.js"
+  }
+}
