@@ -1,0 +1,1521 @@
+[
+  {
+    "iso3": "AFG",
+    "iso2": "AF",
+    "navn": "Afghanistan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "ALB",
+    "iso2": "AL",
+    "navn": "Albania",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "DZA",
+    "iso2": "DZ",
+    "navn": "Algeria",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "ASM",
+    "iso2": "AS",
+    "navn": "American Samoa",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "AND",
+    "iso2": "AD",
+    "navn": "Andorra",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "AGO",
+    "iso2": "AO",
+    "navn": "Angola",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "ATG",
+    "iso2": "AG",
+    "navn": "Antigua and Barbuda",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "ARG",
+    "iso2": "AR",
+    "navn": "Argentina",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "ARM",
+    "iso2": "AM",
+    "navn": "Armenia",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "ABW",
+    "iso2": "AW",
+    "navn": "Aruba",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "AUS",
+    "iso2": "AU",
+    "navn": "Australia",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "AUT",
+    "iso2": "AT",
+    "navn": "Austria",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "AZE",
+    "iso2": "AZ",
+    "navn": "Azerbaijan",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "BHS",
+    "iso2": "BS",
+    "navn": "Bahamas, The",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "BHR",
+    "iso2": "BH",
+    "navn": "Bahrain",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "BGD",
+    "iso2": "BD",
+    "navn": "Bangladesh",
+    "region": "South Asia",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "BRB",
+    "iso2": "BB",
+    "navn": "Barbados",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "BLR",
+    "iso2": "BY",
+    "navn": "Belarus",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "BEL",
+    "iso2": "BE",
+    "navn": "Belgium",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "BLZ",
+    "iso2": "BZ",
+    "navn": "Belize",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "BEN",
+    "iso2": "BJ",
+    "navn": "Benin",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "BMU",
+    "iso2": "BM",
+    "navn": "Bermuda",
+    "region": "North America",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "BTN",
+    "iso2": "BT",
+    "navn": "Bhutan",
+    "region": "South Asia",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "BOL",
+    "iso2": "BO",
+    "navn": "Bolivia",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "BIH",
+    "iso2": "BA",
+    "navn": "Bosnia and Herzegovina",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "BWA",
+    "iso2": "BW",
+    "navn": "Botswana",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "BRA",
+    "iso2": "BR",
+    "navn": "Brazil",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "VGB",
+    "iso2": "VG",
+    "navn": "British Virgin Islands",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "BRN",
+    "iso2": "BN",
+    "navn": "Brunei Darussalam",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "BGR",
+    "iso2": "BG",
+    "navn": "Bulgaria",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "BFA",
+    "iso2": "BF",
+    "navn": "Burkina Faso",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "BDI",
+    "iso2": "BI",
+    "navn": "Burundi",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "CPV",
+    "iso2": "CV",
+    "navn": "Cabo Verde",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "KHM",
+    "iso2": "KH",
+    "navn": "Cambodia",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "CMR",
+    "iso2": "CM",
+    "navn": "Cameroon",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "CAN",
+    "iso2": "CA",
+    "navn": "Canada",
+    "region": "North America",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "CYM",
+    "iso2": "KY",
+    "navn": "Cayman Islands",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "CAF",
+    "iso2": "CF",
+    "navn": "Central African Republic",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "TCD",
+    "iso2": "TD",
+    "navn": "Chad",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "CHI",
+    "iso2": "JG",
+    "navn": "Channel Islands",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "CHL",
+    "iso2": "CL",
+    "navn": "Chile",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "CHN",
+    "iso2": "CN",
+    "navn": "China",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "COL",
+    "iso2": "CO",
+    "navn": "Colombia",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "COM",
+    "iso2": "KM",
+    "navn": "Comoros",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "COD",
+    "iso2": "CD",
+    "navn": "Congo, Dem. Rep.",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "COG",
+    "iso2": "CG",
+    "navn": "Congo, Rep.",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "CRI",
+    "iso2": "CR",
+    "navn": "Costa Rica",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "CIV",
+    "iso2": "CI",
+    "navn": "Cote d'Ivoire",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "HRV",
+    "iso2": "HR",
+    "navn": "Croatia",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "CUB",
+    "iso2": "CU",
+    "navn": "Cuba",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "CUW",
+    "iso2": "CW",
+    "navn": "Curacao",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "CYP",
+    "iso2": "CY",
+    "navn": "Cyprus",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "CZE",
+    "iso2": "CZ",
+    "navn": "Czechia",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "DNK",
+    "iso2": "DK",
+    "navn": "Denmark",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "DJI",
+    "iso2": "DJ",
+    "navn": "Djibouti",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "DMA",
+    "iso2": "DM",
+    "navn": "Dominica",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "DOM",
+    "iso2": "DO",
+    "navn": "Dominican Republic",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "ECU",
+    "iso2": "EC",
+    "navn": "Ecuador",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "EGY",
+    "iso2": "EG",
+    "navn": "Egypt, Arab Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "SLV",
+    "iso2": "SV",
+    "navn": "El Salvador",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "GNQ",
+    "iso2": "GQ",
+    "navn": "Equatorial Guinea",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "ERI",
+    "iso2": "ER",
+    "navn": "Eritrea",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "EST",
+    "iso2": "EE",
+    "navn": "Estonia",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "SWZ",
+    "iso2": "SZ",
+    "navn": "Eswatini",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "ETH",
+    "iso2": "ET",
+    "navn": "Ethiopia",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "FRO",
+    "iso2": "FO",
+    "navn": "Faroe Islands",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "FJI",
+    "iso2": "FJ",
+    "navn": "Fiji",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "FIN",
+    "iso2": "FI",
+    "navn": "Finland",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "FRA",
+    "iso2": "FR",
+    "navn": "France",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "PYF",
+    "iso2": "PF",
+    "navn": "French Polynesia",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "GAB",
+    "iso2": "GA",
+    "navn": "Gabon",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "GMB",
+    "iso2": "GM",
+    "navn": "Gambia, The",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "GEO",
+    "iso2": "GE",
+    "navn": "Georgia",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "DEU",
+    "iso2": "DE",
+    "navn": "Germany",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "GHA",
+    "iso2": "GH",
+    "navn": "Ghana",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "GIB",
+    "iso2": "GI",
+    "navn": "Gibraltar",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "GRC",
+    "iso2": "GR",
+    "navn": "Greece",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "GRL",
+    "iso2": "GL",
+    "navn": "Greenland",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "GRD",
+    "iso2": "GD",
+    "navn": "Grenada",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "GUM",
+    "iso2": "GU",
+    "navn": "Guam",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "GTM",
+    "iso2": "GT",
+    "navn": "Guatemala",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "GIN",
+    "iso2": "GN",
+    "navn": "Guinea",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "GNB",
+    "iso2": "GW",
+    "navn": "Guinea-Bissau",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "GUY",
+    "iso2": "GY",
+    "navn": "Guyana",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "HTI",
+    "iso2": "HT",
+    "navn": "Haiti",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "HND",
+    "iso2": "HN",
+    "navn": "Honduras",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "HKG",
+    "iso2": "HK",
+    "navn": "Hong Kong SAR, China",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "HUN",
+    "iso2": "HU",
+    "navn": "Hungary",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "ISL",
+    "iso2": "IS",
+    "navn": "Iceland",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "IND",
+    "iso2": "IN",
+    "navn": "India",
+    "region": "South Asia",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "IDN",
+    "iso2": "ID",
+    "navn": "Indonesia",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "IRN",
+    "iso2": "IR",
+    "navn": "Iran, Islamic Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "IRQ",
+    "iso2": "IQ",
+    "navn": "Iraq",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "IRL",
+    "iso2": "IE",
+    "navn": "Ireland",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "IMN",
+    "iso2": "IM",
+    "navn": "Isle of Man",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "ISR",
+    "iso2": "IL",
+    "navn": "Israel",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "ITA",
+    "iso2": "IT",
+    "navn": "Italy",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "JAM",
+    "iso2": "JM",
+    "navn": "Jamaica",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "JPN",
+    "iso2": "JP",
+    "navn": "Japan",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "JOR",
+    "iso2": "JO",
+    "navn": "Jordan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "KAZ",
+    "iso2": "KZ",
+    "navn": "Kazakhstan",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "KEN",
+    "iso2": "KE",
+    "navn": "Kenya",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "KIR",
+    "iso2": "KI",
+    "navn": "Kiribati",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "PRK",
+    "iso2": "KP",
+    "navn": "Korea, Dem. People's Rep.",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "KOR",
+    "iso2": "KR",
+    "navn": "Korea, Rep.",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "XKX",
+    "iso2": "XK",
+    "navn": "Kosovo",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "KWT",
+    "iso2": "KW",
+    "navn": "Kuwait",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "KGZ",
+    "iso2": "KG",
+    "navn": "Kyrgyz Republic",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "LAO",
+    "iso2": "LA",
+    "navn": "Lao PDR",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "LVA",
+    "iso2": "LV",
+    "navn": "Latvia",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "LBN",
+    "iso2": "LB",
+    "navn": "Lebanon",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "LSO",
+    "iso2": "LS",
+    "navn": "Lesotho",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "LBR",
+    "iso2": "LR",
+    "navn": "Liberia",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "LBY",
+    "iso2": "LY",
+    "navn": "Libya",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "LIE",
+    "iso2": "LI",
+    "navn": "Liechtenstein",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "LTU",
+    "iso2": "LT",
+    "navn": "Lithuania",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "LUX",
+    "iso2": "LU",
+    "navn": "Luxembourg",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "MAC",
+    "iso2": "MO",
+    "navn": "Macao SAR, China",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "MDG",
+    "iso2": "MG",
+    "navn": "Madagascar",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "MWI",
+    "iso2": "MW",
+    "navn": "Malawi",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "MYS",
+    "iso2": "MY",
+    "navn": "Malaysia",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "MDV",
+    "iso2": "MV",
+    "navn": "Maldives",
+    "region": "South Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "MLI",
+    "iso2": "ML",
+    "navn": "Mali",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "MLT",
+    "iso2": "MT",
+    "navn": "Malta",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "MHL",
+    "iso2": "MH",
+    "navn": "Marshall Islands",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "MRT",
+    "iso2": "MR",
+    "navn": "Mauritania",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "MUS",
+    "iso2": "MU",
+    "navn": "Mauritius",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "MEX",
+    "iso2": "MX",
+    "navn": "Mexico",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "FSM",
+    "iso2": "FM",
+    "navn": "Micronesia, Fed. Sts.",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "MDA",
+    "iso2": "MD",
+    "navn": "Moldova",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "MCO",
+    "iso2": "MC",
+    "navn": "Monaco",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "MNG",
+    "iso2": "MN",
+    "navn": "Mongolia",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "MNE",
+    "iso2": "ME",
+    "navn": "Montenegro",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "MAR",
+    "iso2": "MA",
+    "navn": "Morocco",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "MOZ",
+    "iso2": "MZ",
+    "navn": "Mozambique",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "MMR",
+    "iso2": "MM",
+    "navn": "Myanmar",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "NAM",
+    "iso2": "NA",
+    "navn": "Namibia",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "NRU",
+    "iso2": "NR",
+    "navn": "Naoero",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "NPL",
+    "iso2": "NP",
+    "navn": "Nepal",
+    "region": "South Asia",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "NLD",
+    "iso2": "NL",
+    "navn": "Netherlands",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "NCL",
+    "iso2": "NC",
+    "navn": "New Caledonia",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "NZL",
+    "iso2": "NZ",
+    "navn": "New Zealand",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "NIC",
+    "iso2": "NI",
+    "navn": "Nicaragua",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "NER",
+    "iso2": "NE",
+    "navn": "Niger",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "NGA",
+    "iso2": "NG",
+    "navn": "Nigeria",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "MKD",
+    "iso2": "MK",
+    "navn": "North Macedonia",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "MNP",
+    "iso2": "MP",
+    "navn": "Northern Mariana Islands",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "NOR",
+    "iso2": "NO",
+    "navn": "Norway",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "OMN",
+    "iso2": "OM",
+    "navn": "Oman",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "PAK",
+    "iso2": "PK",
+    "navn": "Pakistan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "PLW",
+    "iso2": "PW",
+    "navn": "Palau",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "PAN",
+    "iso2": "PA",
+    "navn": "Panama",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "PNG",
+    "iso2": "PG",
+    "navn": "Papua New Guinea",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "PRY",
+    "iso2": "PY",
+    "navn": "Paraguay",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "PER",
+    "iso2": "PE",
+    "navn": "Peru",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "PHL",
+    "iso2": "PH",
+    "navn": "Philippines",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "POL",
+    "iso2": "PL",
+    "navn": "Poland",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "PRT",
+    "iso2": "PT",
+    "navn": "Portugal",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "PRI",
+    "iso2": "PR",
+    "navn": "Puerto Rico (US)",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "QAT",
+    "iso2": "QA",
+    "navn": "Qatar",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "ROU",
+    "iso2": "RO",
+    "navn": "Romania",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "RUS",
+    "iso2": "RU",
+    "navn": "Russian Federation",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "RWA",
+    "iso2": "RW",
+    "navn": "Rwanda",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "WSM",
+    "iso2": "WS",
+    "navn": "Samoa",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "SMR",
+    "iso2": "SM",
+    "navn": "San Marino",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "STP",
+    "iso2": "ST",
+    "navn": "Sao Tome and Principe",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "SAU",
+    "iso2": "SA",
+    "navn": "Saudi Arabia",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "SEN",
+    "iso2": "SN",
+    "navn": "Senegal",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "SRB",
+    "iso2": "RS",
+    "navn": "Serbia",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "SYC",
+    "iso2": "SC",
+    "navn": "Seychelles",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "SLE",
+    "iso2": "SL",
+    "navn": "Sierra Leone",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "SGP",
+    "iso2": "SG",
+    "navn": "Singapore",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "SXM",
+    "iso2": "SX",
+    "navn": "Sint Maarten (Dutch part)",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "SVK",
+    "iso2": "SK",
+    "navn": "Slovak Republic",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "SVN",
+    "iso2": "SI",
+    "navn": "Slovenia",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "SLB",
+    "iso2": "SB",
+    "navn": "Solomon Islands",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "SOM",
+    "iso2": "SO",
+    "navn": "Somalia, Fed. Rep.",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "ZAF",
+    "iso2": "ZA",
+    "navn": "South Africa",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "SSD",
+    "iso2": "SS",
+    "navn": "South Sudan",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "ESP",
+    "iso2": "ES",
+    "navn": "Spain",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "LKA",
+    "iso2": "LK",
+    "navn": "Sri Lanka",
+    "region": "South Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "KNA",
+    "iso2": "KN",
+    "navn": "St. Kitts and Nevis",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "LCA",
+    "iso2": "LC",
+    "navn": "St. Lucia",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "MAF",
+    "iso2": "MF",
+    "navn": "St. Martin (French part)",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "VCT",
+    "iso2": "VC",
+    "navn": "St. Vincent and the Grenadines",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "SDN",
+    "iso2": "SD",
+    "navn": "Sudan",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "SUR",
+    "iso2": "SR",
+    "navn": "Suriname",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "SWE",
+    "iso2": "SE",
+    "navn": "Sweden",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "CHE",
+    "iso2": "CH",
+    "navn": "Switzerland",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "SYR",
+    "iso2": "SY",
+    "navn": "Syrian Arab Republic",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "TJK",
+    "iso2": "TJ",
+    "navn": "Tajikistan",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "TZA",
+    "iso2": "TZ",
+    "navn": "Tanzania",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "THA",
+    "iso2": "TH",
+    "navn": "Thailand",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "TLS",
+    "iso2": "TL",
+    "navn": "Timor-Leste",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "TGO",
+    "iso2": "TG",
+    "navn": "Togo",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "TON",
+    "iso2": "TO",
+    "navn": "Tonga",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "TTO",
+    "iso2": "TT",
+    "navn": "Trinidad and Tobago",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "TUN",
+    "iso2": "TN",
+    "navn": "Tunisia",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "TUR",
+    "iso2": "TR",
+    "navn": "Turkiye",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "TKM",
+    "iso2": "TM",
+    "navn": "Turkmenistan",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "TCA",
+    "iso2": "TC",
+    "navn": "Turks and Caicos Islands",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "TUV",
+    "iso2": "TV",
+    "navn": "Tuvalu",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "UGA",
+    "iso2": "UG",
+    "navn": "Uganda",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "UKR",
+    "iso2": "UA",
+    "navn": "Ukraine",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "ARE",
+    "iso2": "AE",
+    "navn": "United Arab Emirates",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "GBR",
+    "iso2": "GB",
+    "navn": "United Kingdom",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "USA",
+    "iso2": "US",
+    "navn": "United States",
+    "region": "North America",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "URY",
+    "iso2": "UY",
+    "navn": "Uruguay",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "UZB",
+    "iso2": "UZ",
+    "navn": "Uzbekistan",
+    "region": "Europe & Central Asia",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "VUT",
+    "iso2": "VU",
+    "navn": "Vanuatu",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "VEN",
+    "iso2": "VE",
+    "navn": "Venezuela, RB",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "VNM",
+    "iso2": "VN",
+    "navn": "Viet Nam",
+    "region": "East Asia & Pacific",
+    "inntektsgruppe": "Upper middle income"
+  },
+  {
+    "iso3": "VIR",
+    "iso2": "VI",
+    "navn": "Virgin Islands (U.S.)",
+    "region": "Latin America & Caribbean ",
+    "inntektsgruppe": "High income"
+  },
+  {
+    "iso3": "PSE",
+    "iso2": "PS",
+    "navn": "West Bank and Gaza",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "YEM",
+    "iso2": "YE",
+    "navn": "Yemen, Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "inntektsgruppe": "Low income"
+  },
+  {
+    "iso3": "ZMB",
+    "iso2": "ZM",
+    "navn": "Zambia",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  },
+  {
+    "iso3": "ZWE",
+    "iso2": "ZW",
+    "navn": "Zimbabwe",
+    "region": "Sub-Saharan Africa ",
+    "inntektsgruppe": "Lower middle income"
+  }
+]

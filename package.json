@@ -3,9 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Isolert JSON-dat motor for VM 5.3",
+  "description": "Isolert JSON-datamotor for VM 5.3",
   "scripts": {
-    "bygg": "node src/bygg_arkiv.js",
-    "oppdater": "node src/oppdater_arkiv.js"
+    "bygg": "node src/oppdater_arkiv.js --full",
+    "oppdater": "node src/oppdater_arkiv.js",
+    "world": "node src/oppdater_arkiv.js --kun-world",
+    "nytt-aar": "node src/oppdater_arkiv.js --nytt-aar"
   }
 }
+

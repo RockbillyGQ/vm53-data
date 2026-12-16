@@ -1,0 +1,77 @@
+name: VM 5.3 Fjernarkiv Oppdatering
+
+on:
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "Velg modus (oppdater, full, kun-world, nytt-aar)"
+        required: true
+        default: "oppdater"
+        type: choice
+        options:
+          - oppdater
+          - full
+          - kun-world
+          - nytt-aar
+
+  schedule:
+    # 28. desember kl. 06:00 UTC: Opprett [inneværende år + 1] som tom kolonne (null)
+    - cron: "0 6 28 12 *"
+    # 2. januar kl. 06:00 UTC: Endelige sluttkurser for gull (XAU/USD) og valuta per 31.12
+    - cron: "0 6 2 1 *"
+    # 15.–31. januar: Ukentlig (mandager kl. 06:00 UTC - IMF WEO Updates)
+    - cron: "0 6 15-31 1 1"
+    # 1.–30. april: Hver 3. dag kl. 06:00 UTC (IMF WEO hovedslipp + WB-revisjoner)
+    - cron: "0 6 1-30/3 4 *"
+    # 10.–31. juli: Ukentlig (mandager kl. 06:00 UTC - IMF WEO Updates)
+    - cron: "0 6 10-31 7 1"
+    # 1.–31. oktober: Hver 3. dag kl. 06:00 UTC (IMF WEO hovedslipp + WB-revisjoner)
+    - cron: "0 6 1-31/3 10 *"
+
+permissions:
+  contents: write
+
+jobs:
+  oppdater-arkiv:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hent arkiv (Checkout)
+        uses: actions/checkout@v4
+
+      - name: Sett opp Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Kjør VM 5.3 datamotor
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODUS="${{ github.event.inputs.modus }}"
+            if [ "$MODUS" = "full" ]; then
+              node src/oppdater_arkiv.js --full
+            elif [ "$MODUS" = "kun-world" ]; then
+              node src/oppdater_arkiv.js --kun-world
+            elif [ "$MODUS" = "nytt-aar" ]; then
+              node src/oppdater_arkiv.js --nytt-aar
+            else
+              node src/oppdater_arkiv.js
+            fi
+          elif [ "${{ github.event.schedule }}" = "0 6 28 12 *" ]; then
+            node src/oppdater_arkiv.js --nytt-aar
+          elif [ "${{ github.event.schedule }}" = "0 6 2 1 *" ]; then
+            node src/oppdater_arkiv.js --kun-world
+          else
+            node src/oppdater_arkiv.js
+          fi
+
+      - name: Lagre og send endringer til GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add data/
+          if ! git diff --staged --quiet; then
+            git commit -m "Automatisk oppdatering av VM 5.3 dataarkiv"
+            git push
+          else
+            echo "Ingen nye tall å lagre."
+          fi
