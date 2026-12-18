@@ -145,5 +145,7 @@ export async function kjorOecdWhr(modus = "oppdater") {
   console.log("Ferdig med OECD, WHR, sparerate og energipris!");
 }
 
-const modus = process.argv.includes("--full") ? "full" : "oppdater";
-kjorOecdWhr(modus).catch((e) => { console.error(e.message); process.exit(1); });
+if (import.meta.url === `file:///${process.argv[1].replace(/\\/g, "/")}`) {
+  const modus = process.argv.includes("--full") ? "full" : "oppdater";
+  kjorOecdWhr(modus).catch((e) => { console.error(e.message); process.exit(1); });
+}
