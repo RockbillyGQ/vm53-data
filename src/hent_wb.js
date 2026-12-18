@@ -20,7 +20,7 @@ export const WB_INDIKATORER = [
   { nokkel: "11_levealder", kode: "SP.DYN.LE00.IN" },
   { nokkel: "13_arbeidsledighet", kode: "SL.UEM.TOTL.ZS" },
   { nokkel: "14_rentebyrde", kode: "GC.XPN.INTP.RV.ZS" },
-  { nokkel: "15_sparerate", kode: "NY.ADJ.NNAT.GN.ZS" },
+  { nokkel: "15_sparerate", kode: "NY.GNS.ICTR.GN.ZS" },
   { nokkel: "17_handelsbalanse", kode: "NE.RSB.GNFS.ZS" },
   { nokkel: "18_driftsbalanse", kode: "BN.CAB.XOKA.GD.ZS" },
   { nokkel: "19_gini", kode: "SI.POV.GINI" }
@@ -28,7 +28,7 @@ export const WB_INDIKATORER = [
 
 async function hentEnWbIndikator(kode, datoFilter) {
   const apiBase = ["https:", "", "api.worldbank.org", "v2", "country", "all", "indicator", kode].join("/");
-  const samlet = {}; // { [iso3]: { [aar]: verdi } }
+  const samlet = {};
   let side = 1;
   let totalSider = 1;
 
@@ -86,7 +86,6 @@ export async function kjorWorldBank(modus = "oppdater") {
 
   console.log(`Starter World Bank-henting (modus: ${modus}, periode: ${datoFilter})...`);
 
-  // Les inn alle eksisterende landfiler i minnet for rask fordeling
   const filer = (await fs.readdir(LAND_MAPPE)).filter((f) => f.endsWith(".json"));
   const landData = {};
   for (const fil of filer) {
@@ -111,7 +110,6 @@ export async function kjorWorldBank(modus = "oppdater") {
     await vent(1200);
   }
 
-  // Skriv oppdaterte filer tilbake til disk
   for (const [iso3, data] of Object.entries(landData)) {
     await fs.writeFile(path.join(LAND_MAPPE, `${iso3}.json`), JSON.stringify(data), "utf8");
   }
