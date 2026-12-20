@@ -50,6 +50,15 @@ function rensHtml(str) {
     .trim();
 }
 
+function finnIso3ITekst(tekst, navnTilIso3) {
+  const ren = tekst.toUpperCase().replace(/\(.*?\)/g, "").trim();
+  if (navnTilIso3[ren]) return navnTilIso3[ren];
+  // Håndter "United States (Alaska)" eller "United Arab Emirates – Abu Dhabi"
+  const foersteDel = ren.split(/[-–—,:]/)[0].trim();
+  if (navnTilIso3[foersteDel]) return navnTilIso3[foersteDel];
+  return null;
+}
+
 export async function kjorSwf() {
   console.log("Henter statlige formuesfond (SWF) fra Wikipedia / IFSWF-oversikten...");
   const navnTilIso3 = await byggLandNavnTilIso3();
@@ -62,32 +71,41 @@ export async function kjorSwf() {
   const svar = await fetch(url, {
     headers: { "User-Agent": "vm53-data-motor/1.0 (https://github.com/RockbillyGQ/vm53-data)" }
   });
-
   if (!svar.ok) throw new Error(`HTTP ${svar.status}`);
 
   const json = await svar.json();
   const html = json?.parse?.text?.["*"] || "";
 
-  // Finn alle wikitable-tabeller og velg den som har flest rader (hovedtabellen)
   const tabeller = html.match(/<table[^>]*class="[^"]*wikitable[^"]*"[^>]*>[\s\S]*?<\/table>/gi) || [];
   const hovedTabell = tabeller.sort((a, b) => b.length - a.length)[0];
   if (!hovedTabell) throw new Error("Fant ingen hovedtabell for SWF.");
 
   const rader = hovedTabell.match(/<tr[^>]*>([\s\S]*?)<\/tr>/gi) || [];
   const sumPerLandMrdUsd = {};
-  let forrigeIso3 = null;
 
   for (const rad of rader.slice(1)) {
     const celler = rad.match(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/gi) || [];
     if (celler.length < 3) continue;
 
     const tekstCeller = celler.map(rensHtml);
-    // Sjekk både kolonne 0 og kolonne 1 for landnavn (ulike rader kan ha flagg/rowspan)
-    let iso3 = navnTilIso3[tekstCeller[0].toUpperCase()] || navnTilIso3[tekstCeller[1].toUpperCase()] || null;
 
-    // Finn AUM-kolonnen (tall i mrd. USD, ignorer årstall)
+    // Let gjennom ALLE celler i raden etter et gyldig landnavn
+    let iso3 = null;
+    let landKolonne = -1;
+    for (let c = 0; c < tekstCeller.length; c++) {
+      const treff = finnIso3ITekst(tekstCeller[c], navnTilIso3);
+      if (treff) {
+        iso3 = treff;
+        landKolonne = c;
+        break;
+      }
+    }
+    if (!iso3) continue;
+
+    // Finn AUM-kolonnen (tall i mrd. USD, ignorer årstall og kolonnen med landnavn)
     let aumMrd = null;
-    for (let i = 1; i < tekstCeller.length; i++) {
+    for (let i = 0; i < tekstCeller.length; i++) {
+      if (i === landKolonne) continue;
       const ren = tekstCeller[i].replace(/,/g, "");
       const m = ren.match(/^(\$?\s*)(\d+(\.\d+)?)/);
       if (!m) continue;
@@ -98,13 +116,7 @@ export async function kjorSwf() {
       break;
     }
 
-    if (iso3) {
-      forrigeIso3 = iso3;
-    } else if (forrigeIso3 && tekstCeller.length <= 5) {
-      iso3 = forrigeIso3;
-    }
-
-    if (iso3 && aumMrd !== null) {
+    if (aumMrd !== null) {
       sumPerLandMrdUsd[iso3] = (sumPerLandMrdUsd[iso3] || 0) + aumMrd;
     }
   }
@@ -119,20 +131,23 @@ export async function kjorSwf() {
     const sti = path.join(LAND_MAPPE, fil);
     const data = JSON.parse(await fs.readFile(sti, "utf8"));
 
-    if (data.primaer?.["10_svf"] && sumPerLandMrdUsd[iso3] !== undefined) {
-      const verdiUsd = Math.round(sumPerLandMrdUsd[iso3] * 1e9);
-      data.primaer["10_svf"].kilde = "IFSWF / SWFI (Wikipedia)";
-      data.primaer["10_svf"].url = "https://wikipedia.org";
-      data.primaer["10_svf"].enhet = "USD";
-      // Nullstill eventuell tidligere testverdi og legg inn kun på aktuelt rapporteringsår
+    if (data.primaer?.["10_svf"]) {
+      // Nullstill gammel testverdi først
       for (const aar of Object.keys(data.primaer["10_svf"].aar)) {
         data.primaer["10_svf"].aar[aar] = null;
       }
-      data.primaer["10_svf"].aar = flettVerdier(
-        data.primaer["10_svf"].aar,
-        { [rapportAar]: verdiUsd },
-        "full"
-      );
+
+      if (sumPerLandMrdUsd[iso3] !== undefined) {
+        const verdiUsd = Math.round(sumPerLandMrdUsd[iso3] * 1e9);
+        data.primaer["10_svf"].kilde = "IFSWF / SWFI (Wikipedia)";
+        data.primaer["10_svf"].url = "https://wikipedia.org";
+        data.primaer["10_svf"].enhet = "USD";
+        data.primaer["10_svf"].aar = flettVerdier(
+          data.primaer["10_svf"].aar,
+          { [rapportAar]: verdiUsd },
+          "full"
+        );
+      }
       await fs.writeFile(sti, JSON.stringify(data), "utf8");
     }
   }
