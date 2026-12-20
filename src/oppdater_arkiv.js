@@ -7,13 +7,14 @@ import { hentAarstall } from "./verktoy.js";
 import { kjorWorldBank } from "./hent_wb.js";
 import { kjorImf } from "./hent_imf.js";
 import { kjorTillegg } from "./hent_tillegg.js";
+import { kjorOecdWhr } from "./hent_oecd_whr.js";
+import { kjorTettHull } from "./tett_hull.js";
 import { kjorWorld } from "./hent_world.js";
 
 const DATA_MAPPE = path.resolve("data");
 const LAND_MAPPE = path.join(DATA_MAPPE, "land");
 const KVITTERING_FIL = path.join(DATA_MAPPE, "sist_oppdatert.json");
 
-// 28. desember: Oppretter [inneværende år + 1] som tom årskolonne (null) i alle filer
 async function klargjorNesteAar() {
   const { innevaerendeAar } = hentAarstall();
   const nesteAar = String(innevaerendeAar + 1);
@@ -25,20 +26,15 @@ async function klargjorNesteAar() {
     const data = JSON.parse(await fs.readFile(sti, "utf8"));
 
     for (const ind of Object.values(data.primaer || {})) {
-      if (ind.aar && !(nesteAar in ind.aar)) {
-        ind.aar[nesteAar] = null;
-      }
+      if (ind.aar && !(nesteAar in ind.aar)) ind.aar[nesteAar] = null;
     }
     for (const ind of Object.values(data.imf || {})) {
-      if (ind.aar && !(nesteAar in ind.aar)) {
-        ind.aar[nesteAar] = null;
-      }
+      if (ind.aar && !(nesteAar in ind.aar)) ind.aar[nesteAar] = null;
     }
 
     await fs.writeFile(sti, JSON.stringify(data), "utf8");
   }
 
-  // Oppdater også WORLD.json
   const worldSti = path.join(DATA_MAPPE, "WORLD.json");
   const worldData = JSON.parse(await fs.readFile(worldSti, "utf8"));
   for (const ind of Object.values(worldData.globalt || {})) {
@@ -98,10 +94,11 @@ async function main() {
     return;
   }
 
-  // Vanlig vedlikehold ("oppdater") eller komplett førstegangsbygg ("full")
   await kjorWorldBank(modus);
   await kjorImf(modus);
   await kjorTillegg(modus);
+  await kjorOecdWhr(modus);
+  await kjorTettHull(modus);
   await kjorWorld(modus);
 
   await skrivKvittering(modus, "OK");
