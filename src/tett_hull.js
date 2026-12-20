@@ -8,11 +8,11 @@ import { vent, hentAarstall, flettVerdier } from "./verktoy.js";
 const LAND_MAPPE = path.resolve("data", "land");
 const HEADERS = { "User-Agent": "Mozilla/5.0 vm53-data/1.0", "Accept": "application/json" };
 
-// 1. 15_sparerate fra World Bank (NY.GNS.ICTR.GN.ZS = Gross savings % of GNI, med full side-løkke)
+// 1. 15_sparerate fra World Bank (NY.GNS.ICTR.ZS = Gross savings % of GDP, med full side-løkke)
 async function hentSparerate(modus) {
   const { innevaerendeAar, aapneAar } = hentAarstall();
   const dato = modus === "full" ? `1960:${innevaerendeAar}` : `${aapneAar[0]}:${innevaerendeAar}`;
-  const apiBase = ["https:", "", "api.worldbank.org", "v2", "country", "all", "indicator", "NY.GNS.ICTR.GN.ZS"].join("/");
+  const apiBase = ["https:", "", "api.worldbank.org", "v2", "country", "all", "indicator", "NY.GNS.ICTR.ZS"].join("/");
   const samlet = {};
   let side = 1;
   let totalSider = 1;
@@ -89,12 +89,12 @@ export async function kjorTettHull(modus = "oppdater") {
     landData[fil.replace(".json", "")] = JSON.parse(await fs.readFile(path.join(LAND_MAPPE, fil), "utf8"));
   }
 
-  console.log("Henter 15_sparerate (World Bank NY.GNS.ICTR.GN.ZS)...");
+  console.log("Henter 15_sparerate (World Bank NY.GNS.ICTR.ZS)...");
   const spare = await hentSparerate(modus);
   console.log(`  -> Fant sparerate for ${Object.keys(spare).length} land.`);
   for (const [iso3, aar] of Object.entries(spare)) {
     if (landData[iso3]?.primaer["15_sparerate"]) {
-      landData[iso3].primaer["15_sparerate"].enhet = "% av BNI";
+      landData[iso3].primaer["15_sparerate"].enhet = "% av BNP";
       landData[iso3].primaer["15_sparerate"].aar = flettVerdier(landData[iso3].primaer["15_sparerate"].aar, aar, modus);
     }
   }
