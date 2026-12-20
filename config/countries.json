@@ -1,0 +1,1738 @@
+[
+  {
+    "kode": "ABW",
+    "iso2": "AW",
+    "navn": "Aruba",
+    "navn_en": "Aruba",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "AFG",
+    "iso2": "AF",
+    "navn": "Afghanistan",
+    "navn_en": "Afghanistan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "AGO",
+    "iso2": "AO",
+    "navn": "Angola",
+    "navn_en": "Angola",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "ALB",
+    "iso2": "AL",
+    "navn": "Albania",
+    "navn_en": "Albania",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "AND",
+    "iso2": "AD",
+    "navn": "Andorra",
+    "navn_en": "Andorra",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "ARE",
+    "iso2": "AE",
+    "navn": "De forente arabiske emirater",
+    "navn_en": "United Arab Emirates",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "ARG",
+    "iso2": "AR",
+    "navn": "Argentina",
+    "navn_en": "Argentina",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "ARM",
+    "iso2": "AM",
+    "navn": "Armenia",
+    "navn_en": "Armenia",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "ASM",
+    "iso2": "AS",
+    "navn": "Amerikansk Samoa",
+    "navn_en": "American Samoa",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "ATG",
+    "iso2": "AG",
+    "navn": "Antigua og Barbuda",
+    "navn_en": "Antigua and Barbuda",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "AUS",
+    "iso2": "AU",
+    "navn": "Australia",
+    "navn_en": "Australia",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "AUT",
+    "iso2": "AT",
+    "navn": "Østerrike",
+    "navn_en": "Austria",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "AZE",
+    "iso2": "AZ",
+    "navn": "Aserbajdsjan",
+    "navn_en": "Azerbaijan",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "BDI",
+    "iso2": "BI",
+    "navn": "Burundi",
+    "navn_en": "Burundi",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "BEL",
+    "iso2": "BE",
+    "navn": "Belgia",
+    "navn_en": "Belgium",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "BEN",
+    "iso2": "BJ",
+    "navn": "Benin",
+    "navn_en": "Benin",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "BFA",
+    "iso2": "BF",
+    "navn": "Burkina Faso",
+    "navn_en": "Burkina Faso",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "BGD",
+    "iso2": "BD",
+    "navn": "Bangladesh",
+    "navn_en": "Bangladesh",
+    "region": "South Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "BGR",
+    "iso2": "BG",
+    "navn": "Bulgaria",
+    "navn_en": "Bulgaria",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "BHR",
+    "iso2": "BH",
+    "navn": "Bahrain",
+    "navn_en": "Bahrain",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "BHS",
+    "iso2": "BS",
+    "navn": "Bahamas",
+    "navn_en": "Bahamas, The",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "BIH",
+    "iso2": "BA",
+    "navn": "Bosnia-Hercegovina",
+    "navn_en": "Bosnia and Herzegovina",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "BLR",
+    "iso2": "BY",
+    "navn": "Belarus",
+    "navn_en": "Belarus",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "BLZ",
+    "iso2": "BZ",
+    "navn": "Belize",
+    "navn_en": "Belize",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "BMU",
+    "iso2": "BM",
+    "navn": "Bermuda",
+    "navn_en": "Bermuda",
+    "region": "North America",
+    "aktiv": true
+  },
+  {
+    "kode": "BOL",
+    "iso2": "BO",
+    "navn": "Bolivia",
+    "navn_en": "Bolivia",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "BRA",
+    "iso2": "BR",
+    "navn": "Brasil",
+    "navn_en": "Brazil",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "BRB",
+    "iso2": "BB",
+    "navn": "Barbados",
+    "navn_en": "Barbados",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "BRN",
+    "iso2": "BN",
+    "navn": "Brunei",
+    "navn_en": "Brunei Darussalam",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "BTN",
+    "iso2": "BT",
+    "navn": "Bhutan",
+    "navn_en": "Bhutan",
+    "region": "South Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "BWA",
+    "iso2": "BW",
+    "navn": "Botswana",
+    "navn_en": "Botswana",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "CAF",
+    "iso2": "CF",
+    "navn": "Den sentralafrikanske republikk",
+    "navn_en": "Central African Republic",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "CAN",
+    "iso2": "CA",
+    "navn": "Canada",
+    "navn_en": "Canada",
+    "region": "North America",
+    "aktiv": true
+  },
+  {
+    "kode": "CHE",
+    "iso2": "CH",
+    "navn": "Sveits",
+    "navn_en": "Switzerland",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "CHI",
+    "iso2": "JG",
+    "navn": "JG",
+    "navn_en": "Channel Islands",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "CHL",
+    "iso2": "CL",
+    "navn": "Chile",
+    "navn_en": "Chile",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "CHN",
+    "iso2": "CN",
+    "navn": "Kina",
+    "navn_en": "China",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "CIV",
+    "iso2": "CI",
+    "navn": "Elfenbenskysten",
+    "navn_en": "Cote d'Ivoire",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "CMR",
+    "iso2": "CM",
+    "navn": "Kamerun",
+    "navn_en": "Cameroon",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "COD",
+    "iso2": "CD",
+    "navn": "Kongo",
+    "navn_en": "Congo, Dem. Rep.",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "COG",
+    "iso2": "CG",
+    "navn": "Kongo-Brazzaville",
+    "navn_en": "Congo, Rep.",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "COL",
+    "iso2": "CO",
+    "navn": "Colombia",
+    "navn_en": "Colombia",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "COM",
+    "iso2": "KM",
+    "navn": "Komorene",
+    "navn_en": "Comoros",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "CPV",
+    "iso2": "CV",
+    "navn": "Kapp Verde",
+    "navn_en": "Cabo Verde",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "CRI",
+    "iso2": "CR",
+    "navn": "Costa Rica",
+    "navn_en": "Costa Rica",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "CUB",
+    "iso2": "CU",
+    "navn": "Cuba",
+    "navn_en": "Cuba",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "CUW",
+    "iso2": "CW",
+    "navn": "Curaçao",
+    "navn_en": "Curacao",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "CYM",
+    "iso2": "KY",
+    "navn": "Caymanøyene",
+    "navn_en": "Cayman Islands",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "CYP",
+    "iso2": "CY",
+    "navn": "Kypros",
+    "navn_en": "Cyprus",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "CZE",
+    "iso2": "CZ",
+    "navn": "Tsjekkia",
+    "navn_en": "Czechia",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "DEU",
+    "iso2": "DE",
+    "navn": "Tyskland",
+    "navn_en": "Germany",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "DJI",
+    "iso2": "DJ",
+    "navn": "Djibouti",
+    "navn_en": "Djibouti",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "DMA",
+    "iso2": "DM",
+    "navn": "Dominica",
+    "navn_en": "Dominica",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "DNK",
+    "iso2": "DK",
+    "navn": "Danmark",
+    "navn_en": "Denmark",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "DOM",
+    "iso2": "DO",
+    "navn": "Den dominikanske republikk",
+    "navn_en": "Dominican Republic",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "DZA",
+    "iso2": "DZ",
+    "navn": "Algerie",
+    "navn_en": "Algeria",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "ECU",
+    "iso2": "EC",
+    "navn": "Ecuador",
+    "navn_en": "Ecuador",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "EGY",
+    "iso2": "EG",
+    "navn": "Egypt",
+    "navn_en": "Egypt, Arab Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "ERI",
+    "iso2": "ER",
+    "navn": "Eritrea",
+    "navn_en": "Eritrea",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "ESP",
+    "iso2": "ES",
+    "navn": "Spania",
+    "navn_en": "Spain",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "EST",
+    "iso2": "EE",
+    "navn": "Estland",
+    "navn_en": "Estonia",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "ETH",
+    "iso2": "ET",
+    "navn": "Etiopia",
+    "navn_en": "Ethiopia",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "FIN",
+    "iso2": "FI",
+    "navn": "Finland",
+    "navn_en": "Finland",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "FJI",
+    "iso2": "FJ",
+    "navn": "Fiji",
+    "navn_en": "Fiji",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "FRA",
+    "iso2": "FR",
+    "navn": "Frankrike",
+    "navn_en": "France",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "FRO",
+    "iso2": "FO",
+    "navn": "Færøyene",
+    "navn_en": "Faroe Islands",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "FSM",
+    "iso2": "FM",
+    "navn": "Mikronesiaføderasjonen",
+    "navn_en": "Micronesia, Fed. Sts.",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "GAB",
+    "iso2": "GA",
+    "navn": "Gabon",
+    "navn_en": "Gabon",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "GBR",
+    "iso2": "GB",
+    "navn": "Storbritannia",
+    "navn_en": "United Kingdom",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "GEO",
+    "iso2": "GE",
+    "navn": "Georgia",
+    "navn_en": "Georgia",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "GHA",
+    "iso2": "GH",
+    "navn": "Ghana",
+    "navn_en": "Ghana",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "GIB",
+    "iso2": "GI",
+    "navn": "Gibraltar",
+    "navn_en": "Gibraltar",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "GIN",
+    "iso2": "GN",
+    "navn": "Guinea",
+    "navn_en": "Guinea",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "GMB",
+    "iso2": "GM",
+    "navn": "Gambia",
+    "navn_en": "Gambia, The",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "GNB",
+    "iso2": "GW",
+    "navn": "Guinea-Bissau",
+    "navn_en": "Guinea-Bissau",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "GNQ",
+    "iso2": "GQ",
+    "navn": "Ekvatorial-Guinea",
+    "navn_en": "Equatorial Guinea",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "GRC",
+    "iso2": "GR",
+    "navn": "Hellas",
+    "navn_en": "Greece",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "GRD",
+    "iso2": "GD",
+    "navn": "Grenada",
+    "navn_en": "Grenada",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "GRL",
+    "iso2": "GL",
+    "navn": "Grønland",
+    "navn_en": "Greenland",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "GTM",
+    "iso2": "GT",
+    "navn": "Guatemala",
+    "navn_en": "Guatemala",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "GUM",
+    "iso2": "GU",
+    "navn": "Guam",
+    "navn_en": "Guam",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "GUY",
+    "iso2": "GY",
+    "navn": "Guyana",
+    "navn_en": "Guyana",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "HKG",
+    "iso2": "HK",
+    "navn": "Hongkong SAR Kina",
+    "navn_en": "Hong Kong SAR, China",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "HND",
+    "iso2": "HN",
+    "navn": "Honduras",
+    "navn_en": "Honduras",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "HRV",
+    "iso2": "HR",
+    "navn": "Kroatia",
+    "navn_en": "Croatia",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "HTI",
+    "iso2": "HT",
+    "navn": "Haiti",
+    "navn_en": "Haiti",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "HUN",
+    "iso2": "HU",
+    "navn": "Ungarn",
+    "navn_en": "Hungary",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "IDN",
+    "iso2": "ID",
+    "navn": "Indonesia",
+    "navn_en": "Indonesia",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "IMN",
+    "iso2": "IM",
+    "navn": "Man",
+    "navn_en": "Isle of Man",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "IND",
+    "iso2": "IN",
+    "navn": "India",
+    "navn_en": "India",
+    "region": "South Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "IRL",
+    "iso2": "IE",
+    "navn": "Irland",
+    "navn_en": "Ireland",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "IRN",
+    "iso2": "IR",
+    "navn": "Iran",
+    "navn_en": "Iran, Islamic Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "IRQ",
+    "iso2": "IQ",
+    "navn": "Irak",
+    "navn_en": "Iraq",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "ISL",
+    "iso2": "IS",
+    "navn": "Island",
+    "navn_en": "Iceland",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "ISR",
+    "iso2": "IL",
+    "navn": "Israel",
+    "navn_en": "Israel",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "ITA",
+    "iso2": "IT",
+    "navn": "Italia",
+    "navn_en": "Italy",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "JAM",
+    "iso2": "JM",
+    "navn": "Jamaica",
+    "navn_en": "Jamaica",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "JOR",
+    "iso2": "JO",
+    "navn": "Jordan",
+    "navn_en": "Jordan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "JPN",
+    "iso2": "JP",
+    "navn": "Japan",
+    "navn_en": "Japan",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "KAZ",
+    "iso2": "KZ",
+    "navn": "Kasakhstan",
+    "navn_en": "Kazakhstan",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "KEN",
+    "iso2": "KE",
+    "navn": "Kenya",
+    "navn_en": "Kenya",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "KGZ",
+    "iso2": "KG",
+    "navn": "Kirgisistan",
+    "navn_en": "Kyrgyz Republic",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "KHM",
+    "iso2": "KH",
+    "navn": "Kambodsja",
+    "navn_en": "Cambodia",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "KIR",
+    "iso2": "KI",
+    "navn": "Kiribati",
+    "navn_en": "Kiribati",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "KNA",
+    "iso2": "KN",
+    "navn": "Saint Kitts og Nevis",
+    "navn_en": "St. Kitts and Nevis",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "KOR",
+    "iso2": "KR",
+    "navn": "Sør-Korea",
+    "navn_en": "Korea, Rep.",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "KWT",
+    "iso2": "KW",
+    "navn": "Kuwait",
+    "navn_en": "Kuwait",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "LAO",
+    "iso2": "LA",
+    "navn": "Laos",
+    "navn_en": "Lao PDR",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "LBN",
+    "iso2": "LB",
+    "navn": "Libanon",
+    "navn_en": "Lebanon",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "LBR",
+    "iso2": "LR",
+    "navn": "Liberia",
+    "navn_en": "Liberia",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "LBY",
+    "iso2": "LY",
+    "navn": "Libya",
+    "navn_en": "Libya",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "LCA",
+    "iso2": "LC",
+    "navn": "St. Lucia",
+    "navn_en": "St. Lucia",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "LIE",
+    "iso2": "LI",
+    "navn": "Liechtenstein",
+    "navn_en": "Liechtenstein",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "LKA",
+    "iso2": "LK",
+    "navn": "Sri Lanka",
+    "navn_en": "Sri Lanka",
+    "region": "South Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "LSO",
+    "iso2": "LS",
+    "navn": "Lesotho",
+    "navn_en": "Lesotho",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "LTU",
+    "iso2": "LT",
+    "navn": "Litauen",
+    "navn_en": "Lithuania",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "LUX",
+    "iso2": "LU",
+    "navn": "Luxemburg",
+    "navn_en": "Luxembourg",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "LVA",
+    "iso2": "LV",
+    "navn": "Latvia",
+    "navn_en": "Latvia",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "MAC",
+    "iso2": "MO",
+    "navn": "Macao SAR Kina",
+    "navn_en": "Macao SAR, China",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "MAF",
+    "iso2": "MF",
+    "navn": "Saint-Martin",
+    "navn_en": "St. Martin (French part)",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "MAR",
+    "iso2": "MA",
+    "navn": "Marokko",
+    "navn_en": "Morocco",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "MCO",
+    "iso2": "MC",
+    "navn": "Monaco",
+    "navn_en": "Monaco",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "MDA",
+    "iso2": "MD",
+    "navn": "Moldova",
+    "navn_en": "Moldova",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "MDG",
+    "iso2": "MG",
+    "navn": "Madagaskar",
+    "navn_en": "Madagascar",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "MDV",
+    "iso2": "MV",
+    "navn": "Maldivene",
+    "navn_en": "Maldives",
+    "region": "South Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "MEX",
+    "iso2": "MX",
+    "navn": "Mexico",
+    "navn_en": "Mexico",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "MHL",
+    "iso2": "MH",
+    "navn": "Marshalløyene",
+    "navn_en": "Marshall Islands",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "MKD",
+    "iso2": "MK",
+    "navn": "Nord-Makedonia",
+    "navn_en": "North Macedonia",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "MLI",
+    "iso2": "ML",
+    "navn": "Mali",
+    "navn_en": "Mali",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "MLT",
+    "iso2": "MT",
+    "navn": "Malta",
+    "navn_en": "Malta",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "MMR",
+    "iso2": "MM",
+    "navn": "Myanmar (Burma)",
+    "navn_en": "Myanmar",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "MNE",
+    "iso2": "ME",
+    "navn": "Montenegro",
+    "navn_en": "Montenegro",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "MNG",
+    "iso2": "MN",
+    "navn": "Mongolia",
+    "navn_en": "Mongolia",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "MNP",
+    "iso2": "MP",
+    "navn": "Nord-Marianene",
+    "navn_en": "Northern Mariana Islands",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "MOZ",
+    "iso2": "MZ",
+    "navn": "Mosambik",
+    "navn_en": "Mozambique",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "MRT",
+    "iso2": "MR",
+    "navn": "Mauritania",
+    "navn_en": "Mauritania",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "MUS",
+    "iso2": "MU",
+    "navn": "Mauritius",
+    "navn_en": "Mauritius",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "MWI",
+    "iso2": "MW",
+    "navn": "Malawi",
+    "navn_en": "Malawi",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "MYS",
+    "iso2": "MY",
+    "navn": "Malaysia",
+    "navn_en": "Malaysia",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "NAM",
+    "iso2": "NA",
+    "navn": "Namibia",
+    "navn_en": "Namibia",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "NCL",
+    "iso2": "NC",
+    "navn": "Ny-Caledonia",
+    "navn_en": "New Caledonia",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "NER",
+    "iso2": "NE",
+    "navn": "Niger",
+    "navn_en": "Niger",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "NGA",
+    "iso2": "NG",
+    "navn": "Nigeria",
+    "navn_en": "Nigeria",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "NIC",
+    "iso2": "NI",
+    "navn": "Nicaragua",
+    "navn_en": "Nicaragua",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "NLD",
+    "iso2": "NL",
+    "navn": "Nederland",
+    "navn_en": "Netherlands",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "NOR",
+    "iso2": "NO",
+    "navn": "Norge",
+    "navn_en": "Norway",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "NPL",
+    "iso2": "NP",
+    "navn": "Nepal",
+    "navn_en": "Nepal",
+    "region": "South Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "NRU",
+    "iso2": "NR",
+    "navn": "Nauru",
+    "navn_en": "Naoero",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "NZL",
+    "iso2": "NZ",
+    "navn": "New Zealand",
+    "navn_en": "New Zealand",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "OMN",
+    "iso2": "OM",
+    "navn": "Oman",
+    "navn_en": "Oman",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "PAK",
+    "iso2": "PK",
+    "navn": "Pakistan",
+    "navn_en": "Pakistan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "PAN",
+    "iso2": "PA",
+    "navn": "Panama",
+    "navn_en": "Panama",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "PER",
+    "iso2": "PE",
+    "navn": "Peru",
+    "navn_en": "Peru",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "PHL",
+    "iso2": "PH",
+    "navn": "Filippinene",
+    "navn_en": "Philippines",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "PLW",
+    "iso2": "PW",
+    "navn": "Palau",
+    "navn_en": "Palau",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "PNG",
+    "iso2": "PG",
+    "navn": "Papua Ny-Guinea",
+    "navn_en": "Papua New Guinea",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "POL",
+    "iso2": "PL",
+    "navn": "Polen",
+    "navn_en": "Poland",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "PRI",
+    "iso2": "PR",
+    "navn": "Puerto Rico",
+    "navn_en": "Puerto Rico (US)",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "PRK",
+    "iso2": "KP",
+    "navn": "Nord-Korea",
+    "navn_en": "Korea, Dem. People's Rep.",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "PRT",
+    "iso2": "PT",
+    "navn": "Portugal",
+    "navn_en": "Portugal",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "PRY",
+    "iso2": "PY",
+    "navn": "Paraguay",
+    "navn_en": "Paraguay",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "PSE",
+    "iso2": "PS",
+    "navn": "Det palestinske området",
+    "navn_en": "West Bank and Gaza",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "PYF",
+    "iso2": "PF",
+    "navn": "Fransk Polynesia",
+    "navn_en": "French Polynesia",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "QAT",
+    "iso2": "QA",
+    "navn": "Qatar",
+    "navn_en": "Qatar",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "ROU",
+    "iso2": "RO",
+    "navn": "Romania",
+    "navn_en": "Romania",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "RUS",
+    "iso2": "RU",
+    "navn": "Russland",
+    "navn_en": "Russian Federation",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "RWA",
+    "iso2": "RW",
+    "navn": "Rwanda",
+    "navn_en": "Rwanda",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "SAU",
+    "iso2": "SA",
+    "navn": "Saudi-Arabia",
+    "navn_en": "Saudi Arabia",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "SDN",
+    "iso2": "SD",
+    "navn": "Sudan",
+    "navn_en": "Sudan",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "SEN",
+    "iso2": "SN",
+    "navn": "Senegal",
+    "navn_en": "Senegal",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "SGP",
+    "iso2": "SG",
+    "navn": "Singapore",
+    "navn_en": "Singapore",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "SLB",
+    "iso2": "SB",
+    "navn": "Salomonøyene",
+    "navn_en": "Solomon Islands",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "SLE",
+    "iso2": "SL",
+    "navn": "Sierra Leone",
+    "navn_en": "Sierra Leone",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "SLV",
+    "iso2": "SV",
+    "navn": "El Salvador",
+    "navn_en": "El Salvador",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "SMR",
+    "iso2": "SM",
+    "navn": "San Marino",
+    "navn_en": "San Marino",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "SOM",
+    "iso2": "SO",
+    "navn": "Somalia",
+    "navn_en": "Somalia, Fed. Rep.",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "SRB",
+    "iso2": "RS",
+    "navn": "Serbia",
+    "navn_en": "Serbia",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "SSD",
+    "iso2": "SS",
+    "navn": "Sør-Sudan",
+    "navn_en": "South Sudan",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "STP",
+    "iso2": "ST",
+    "navn": "São Tomé og Príncipe",
+    "navn_en": "Sao Tome and Principe",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "SUR",
+    "iso2": "SR",
+    "navn": "Surinam",
+    "navn_en": "Suriname",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "SVK",
+    "iso2": "SK",
+    "navn": "Slovakia",
+    "navn_en": "Slovak Republic",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "SVN",
+    "iso2": "SI",
+    "navn": "Slovenia",
+    "navn_en": "Slovenia",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "SWE",
+    "iso2": "SE",
+    "navn": "Sverige",
+    "navn_en": "Sweden",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "SWZ",
+    "iso2": "SZ",
+    "navn": "Eswatini",
+    "navn_en": "Eswatini",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "SXM",
+    "iso2": "SX",
+    "navn": "Sint Maarten",
+    "navn_en": "Sint Maarten (Dutch part)",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "SYC",
+    "iso2": "SC",
+    "navn": "Seychellene",
+    "navn_en": "Seychelles",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "SYR",
+    "iso2": "SY",
+    "navn": "Syria",
+    "navn_en": "Syrian Arab Republic",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "TCA",
+    "iso2": "TC",
+    "navn": "Turks- og Caicosøyene",
+    "navn_en": "Turks and Caicos Islands",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "TCD",
+    "iso2": "TD",
+    "navn": "Tsjad",
+    "navn_en": "Chad",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "TGO",
+    "iso2": "TG",
+    "navn": "Togo",
+    "navn_en": "Togo",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "THA",
+    "iso2": "TH",
+    "navn": "Thailand",
+    "navn_en": "Thailand",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "TJK",
+    "iso2": "TJ",
+    "navn": "Tadsjikistan",
+    "navn_en": "Tajikistan",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "TKM",
+    "iso2": "TM",
+    "navn": "Turkmenistan",
+    "navn_en": "Turkmenistan",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "TLS",
+    "iso2": "TL",
+    "navn": "Øst-Timor",
+    "navn_en": "Timor-Leste",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "TON",
+    "iso2": "TO",
+    "navn": "Tonga",
+    "navn_en": "Tonga",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "TTO",
+    "iso2": "TT",
+    "navn": "Trinidad og Tobago",
+    "navn_en": "Trinidad and Tobago",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "TUN",
+    "iso2": "TN",
+    "navn": "Tunisia",
+    "navn_en": "Tunisia",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "TUR",
+    "iso2": "TR",
+    "navn": "Tyrkia",
+    "navn_en": "Turkiye",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "TUV",
+    "iso2": "TV",
+    "navn": "Tuvalu",
+    "navn_en": "Tuvalu",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "TZA",
+    "iso2": "TZ",
+    "navn": "Tanzania",
+    "navn_en": "Tanzania",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "UGA",
+    "iso2": "UG",
+    "navn": "Uganda",
+    "navn_en": "Uganda",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "UKR",
+    "iso2": "UA",
+    "navn": "Ukraina",
+    "navn_en": "Ukraine",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "URY",
+    "iso2": "UY",
+    "navn": "Uruguay",
+    "navn_en": "Uruguay",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "USA",
+    "iso2": "US",
+    "navn": "USA",
+    "navn_en": "United States",
+    "region": "North America",
+    "aktiv": true
+  },
+  {
+    "kode": "UZB",
+    "iso2": "UZ",
+    "navn": "Usbekistan",
+    "navn_en": "Uzbekistan",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "VCT",
+    "iso2": "VC",
+    "navn": "St. Vincent og Grenadinene",
+    "navn_en": "St. Vincent and the Grenadines",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "VEN",
+    "iso2": "VE",
+    "navn": "Venezuela",
+    "navn_en": "Venezuela, RB",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "VGB",
+    "iso2": "VG",
+    "navn": "De britiske jomfruøyene",
+    "navn_en": "British Virgin Islands",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "VIR",
+    "iso2": "VI",
+    "navn": "De amerikanske jomfruøyene",
+    "navn_en": "Virgin Islands (U.S.)",
+    "region": "Latin America & Caribbean ",
+    "aktiv": true
+  },
+  {
+    "kode": "VNM",
+    "iso2": "VN",
+    "navn": "Vietnam",
+    "navn_en": "Viet Nam",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "VUT",
+    "iso2": "VU",
+    "navn": "Vanuatu",
+    "navn_en": "Vanuatu",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "WSM",
+    "iso2": "WS",
+    "navn": "Samoa",
+    "navn_en": "Samoa",
+    "region": "East Asia & Pacific",
+    "aktiv": true
+  },
+  {
+    "kode": "XKX",
+    "iso2": "XK",
+    "navn": "Kosovo",
+    "navn_en": "Kosovo",
+    "region": "Europe & Central Asia",
+    "aktiv": true
+  },
+  {
+    "kode": "YEM",
+    "iso2": "YE",
+    "navn": "Jemen",
+    "navn_en": "Yemen, Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "aktiv": true
+  },
+  {
+    "kode": "ZAF",
+    "iso2": "ZA",
+    "navn": "Sør-Afrika",
+    "navn_en": "South Africa",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "ZMB",
+    "iso2": "ZM",
+    "navn": "Zambia",
+    "navn_en": "Zambia",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  },
+  {
+    "kode": "ZWE",
+    "iso2": "ZW",
+    "navn": "Zimbabwe",
+    "navn_en": "Zimbabwe",
+    "region": "Sub-Saharan Africa ",
+    "aktiv": true
+  }
+]
