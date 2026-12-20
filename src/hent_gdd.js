@@ -1,5 +1,5 @@
 // src/hent_gdd.js
-// Henter IMF Global Debt Database (GG_DEBT_GDP og CG_DEBT_GDP) til imf-fallback og beregner trygg restpost 6b (kun når gg >= cg)
+// Henter IMF Global Debt Database (GG_DEBT_GDP og CG_DEBT_GDP) til imf-fallback og merker beregnet restpost 6b eksplisitt
 
 import fs from "node:fs/promises";
 import path from "node:path";
@@ -17,7 +17,7 @@ async function hentImfDataMapper(indikator) {
 }
 
 export async function kjorImfGdd(modus = "oppdater") {
-  console.log(`Henter IMF Global Debt Database (6, 6a og trygg restpost 6b, modus: ${modus})...`);
+  console.log(`Henter IMF Global Debt Database med status-merking (modus: ${modus})...`);
   const { alleAar } = hentAarstall();
 
   const ggPerLand = await hentImfDataMapper("GG_DEBT_GDP");
@@ -33,20 +33,28 @@ export async function kjorImfGdd(modus = "oppdater") {
     const data = JSON.parse(await fs.readFile(sti, "utf8"));
     if (!data.imf) continue;
 
+    // Merk alle primær-indikatorer og vanlige IMF-indikatorer som "faktisk"
+    for (const ind of Object.values(data.primaer || {})) {
+      ind.status = "faktisk";
+    }
+    for (const [nokkel, ind] of Object.entries(data.imf || {})) {
+      if (nokkel !== "6b_subnasjonal_gjeld") ind.status = "faktisk";
+    }
+
     const ggRa = ggPerLand[iso3] || {};
     const cgRa = cgPerLand[iso3] || {};
-    if (Object.keys(ggRa).length === 0 && Object.keys(cgRa).length === 0) continue;
 
-    // 1. Sørg for at 6a_sentralstatsgjeld og 6b_subnasjonal_gjeld finnes under imf
     if (!data.imf["6a_sentralstatsgjeld"]) {
       data.imf["6a_sentralstatsgjeld"] = {
         kode: "CG_DEBT_GDP",
         kilde: "IMF GDD",
         url: "https://imf.org",
         enhet: "% av BNP",
-        type: "faktisk",
+        status: "faktisk",
         aar: lagTomTidslinje(alleAar)
       };
+    } else {
+      data.imf["6a_sentralstatsgjeld"].status = "faktisk";
     }
 
     if (!data.imf["6b_subnasjonal_gjeld"]) {
@@ -55,32 +63,35 @@ export async function kjorImfGdd(modus = "oppdater") {
         kilde: "IMF GDD (restpost 6 - 6a)",
         url: "https://imf.org",
         enhet: "% av BNP",
-        type: "restpost",
+        status: "beregnet_restpost",
         aar: lagTomTidslinje(alleAar)
       };
+    } else {
+      data.imf["6b_subnasjonal_gjeld"].status = "beregnet_restpost";
+      delete data.imf["6b_subnasjonal_gjeld"].type;
     }
 
-    // 2. Oppdater 6a (Sentralstatsgjeld) og beregn trygg restpost 6b (kun når både 6 og 6a finnes og gg >= cg)
-    data.imf["6a_sentralstatsgjeld"].aar = flettVerdier(data.imf["6a_sentralstatsgjeld"].aar, cgRa, modus);
+    if (Object.keys(ggRa).length > 0 || Object.keys(cgRa).length > 0) {
+      data.imf["6a_sentralstatsgjeld"].aar = flettVerdier(data.imf["6a_sentralstatsgjeld"].aar, cgRa, modus);
 
-    const restpostAar = {};
-    for (const aar of alleAar) {
-      const gg = rensTall(ggRa[aar]);
-      const cg = rensTall(cgRa[aar]);
-      if (gg !== null && cg !== null && gg >= cg) {
-        restpostAar[aar] = Math.round((gg - cg) * 100) / 100;
-      } else {
-        restpostAar[aar] = null;
+      const restpostAar = {};
+      for (const aar of alleAar) {
+        const gg = rensTall(ggRa[aar]);
+        const cg = rensTall(cgRa[aar]);
+        if (gg !== null && cg !== null && gg >= cg) {
+          restpostAar[aar] = Math.round((gg - cg) * 100) / 100;
+        } else {
+          restpostAar[aar] = null;
+        }
       }
+      data.imf["6b_subnasjonal_gjeld"].aar = flettVerdier(data.imf["6b_subnasjonal_gjeld"].aar, restpostAar, modus);
+      oppdatertAntall++;
     }
-
-    data.imf["6b_subnasjonal_gjeld"].aar = flettVerdier(data.imf["6b_subnasjonal_gjeld"].aar, restpostAar, modus);
-    oppdatertAntall++;
 
     await fs.writeFile(sti, JSON.stringify(data), "utf8");
   }
 
-  console.log(`IMF GDD ferdig! Oppdaterte 6a og 6b for ${oppdatertAntall} land.`);
+  console.log(`Ferdig! Status-merking og IMF GDD oppdatert for ${oppdatertAntall} land.`);
 }
 
 if (import.meta.url === `file:///${process.argv[1].replace(/\\/g, "/")}`) {
