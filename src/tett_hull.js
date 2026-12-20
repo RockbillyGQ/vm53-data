@@ -8,7 +8,6 @@ import { vent, hentAarstall, flettVerdier } from "./verktoy.js";
 const LAND_MAPPE = path.resolve("data", "land");
 const HEADERS = { "User-Agent": "Mozilla/5.0 vm53-data/1.0", "Accept": "application/json" };
 
-// 1. 15_sparerate fra World Bank (NY.GNS.ICTR.ZS = Gross savings % of GDP)
 async function hentSparerate(modus) {
   const { innevaerendeAar, aapneAar } = hentAarstall();
   const dato = modus === "full" ? `1960:${innevaerendeAar}` : `${aapneAar[0]}:${innevaerendeAar}`;
@@ -27,7 +26,6 @@ async function hentSparerate(modus) {
   return samlet;
 }
 
-// 2. 6b_subnasjonal_gjeld fra OECD Subnational Debt via DBnomics (S13M = delstat + kommune, S1313 = kommune)
 async function hentSubnasjonalGjeld() {
   const apiBase = ["https:", "", "api.db.nomics.world", "v22", "series", "OECD", "DSD_DASHBOARD@DEBT"].join("/");
   const samlet = {};
@@ -53,18 +51,23 @@ async function hentSubnasjonalGjeld() {
   return samlet;
 }
 
-// 3. 16_energipris fra World Bank Pink Sheet via DBnomics (IENERGY-1W)
 async function hentEnergipris() {
   const apiBase = ["https:", "", "api.db.nomics.world", "v22", "series", "WB", "commodity_prices"].join("/");
-  const dims = encodeURIComponent(JSON.stringify({ indicator: ["IENERGY-1W"] }));
+  const dims = encodeURIComponent(JSON.stringify({ indicator: ["IENERGY-1M"] }));
   const svar = await fetch(`${apiBase}?dimensions=${dims}&observations=1&limit=10`, { headers: HEADERS });
   if (!svar.ok) return {};
   const serie = (await svar.json())?.series?.docs?.[0];
-  const perAar = {};
+  const mnd = {};
   (serie?.period || []).forEach((p, i) => {
-    const val = serie.value?.[i];
-    if (val !== "NA" && val !== null) perAar[String(p).slice(0, 4)] = val;
+    const val = Number(serie.value?.[i]);
+    if (Number.isFinite(val)) (mnd[String(p).slice(0, 4)] ??= []).push(val);
   });
+  const perAar = {};
+  for (const [aar, liste] of Object.entries(mnd)) {
+    if (liste.length === 12) {
+      perAar[aar] = Math.round((liste.reduce((a, b) => a + b, 0) / 12) * 100) / 100;
+    }
+  }
   return perAar;
 }
 
@@ -96,7 +99,7 @@ export async function kjorTettHull(modus = "oppdater") {
   }
   await vent(1200);
 
-  console.log("Henter 16_energipris (WB Pink Sheet IENERGY-1W)...");
+  console.log("Henter 16_energipris (WB Pink Sheet IENERGY-1M)...");
   const energi = await hentEnergipris();
   console.log(`  -> Fant energiprisindeks for ${Object.keys(energi).length} år.`);
   for (const data of Object.values(landData)) {
