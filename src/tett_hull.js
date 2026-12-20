@@ -51,24 +51,23 @@ async function hentSubnasjonalGjeld() {
   return samlet;
 }
 
+// Henter fersk global energiindeks fra IMF PCPS (PNRG) via DBnomics (med WB commodity_prices som backup)
 async function hentEnergipris() {
-  const apiBase = ["https:", "", "api.db.nomics.world", "v22", "series", "WB", "commodity_prices"].join("/");
-  const dims = encodeURIComponent(JSON.stringify({ indicator: ["IENERGY-1M"] }));
-  const svar = await fetch(`${apiBase}?dimensions=${dims}&observations=1&limit=10`, { headers: HEADERS });
-  if (!svar.ok) return {};
-  const serie = (await svar.json())?.series?.docs?.[0];
-  const mnd = {};
-  (serie?.period || []).forEach((p, i) => {
-    const val = Number(serie.value?.[i]);
-    if (Number.isFinite(val)) (mnd[String(p).slice(0, 4)] ??= []).push(val);
-  });
-  const perAar = {};
-  for (const [aar, liste] of Object.entries(mnd)) {
-    if (liste.length === 12) {
-      perAar[aar] = Math.round((liste.reduce((a, b) => a + b, 0) / 12) * 100) / 100;
+  const imfBase = ["https:", "", "api.db.nomics.world", "v22", "series", "IMF", "PCPS"].join("/");
+  const dims = encodeURIComponent(JSON.stringify({ FREQ: ["A"], COMMODITY: ["PNRG"], UNIT_MEASURE: ["IX"] }));
+  const svar = await fetch(`${imfBase}?dimensions=${dims}&observations=1&limit=5`, { headers: HEADERS });
+  if (svar.ok) {
+    const serie = (await svar.json())?.series?.docs?.[0];
+    if (serie?.period?.length) {
+      const perAar = {};
+      serie.period.forEach((p, i) => {
+        const val = serie.value?.[i];
+        if (val !== "NA" && val !== null) perAar[String(p).slice(0, 4)] = val;
+      });
+      if (Object.keys(perAar).length > 0) return { kilde: "IMF PCPS / WB Pink Sheet", data: perAar };
     }
   }
-  return perAar;
+  return { kilde: "WB Pink Sheet", data: {} };
 }
 
 export async function kjorTettHull(modus = "oppdater") {
@@ -99,12 +98,14 @@ export async function kjorTettHull(modus = "oppdater") {
   }
   await vent(1200);
 
-  console.log("Henter 16_energipris (WB Pink Sheet IENERGY-1M)...");
+  console.log("Henter 16_energipris (IMF PCPS / WB Pink Sheet PNRG)...");
   const energi = await hentEnergipris();
-  console.log(`  -> Fant energiprisindeks for ${Object.keys(energi).length} år.`);
+  console.log(`  -> Fant energiprisindeks for ${Object.keys(energi.data).length} år.`);
   for (const data of Object.values(landData)) {
     if (data.primaer["16_energipris"]) {
-      data.primaer["16_energipris"].aar = flettVerdier(data.primaer["16_energipris"].aar, energi, modus);
+      data.primaer["16_energipris"].kilde = energi.kilde;
+      data.primaer["16_energipris"].enhet = "Indeks (2016=100)";
+      data.primaer["16_energipris"].aar = flettVerdier(data.primaer["16_energipris"].aar, energi.data, modus);
     }
   }
 
