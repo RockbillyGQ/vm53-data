@@ -9,6 +9,7 @@ import { kjorImf } from "./hent_imf.js";
 import { kjorTillegg } from "./hent_tillegg.js";
 import { kjorOecdWhr } from "./hent_oecd_whr.js";
 import { kjorTettHull } from "./tett_hull.js";
+import { kjorSwf } from "./hent_swf.js";
 import { kjorWorld } from "./hent_world.js";
 
 const DATA_MAPPE = path.resolve("data");
@@ -99,6 +100,7 @@ async function main() {
   await kjorTillegg(modus);
   await kjorOecdWhr(modus);
   await kjorTettHull(modus);
+  await kjorSwf();
   await kjorWorld(modus);
 
   await skrivKvittering(modus, "OK");
