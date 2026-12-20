@@ -6,6 +6,7 @@ import path from "node:path";
 import { hentAarstall } from "./verktoy.js";
 import { kjorWorldBank } from "./hent_wb.js";
 import { kjorImf } from "./hent_imf.js";
+import { kjorImfGdd } from "./hent_gdd.js";
 import { kjorTillegg } from "./hent_tillegg.js";
 import { kjorOecdWhr } from "./hent_oecd_whr.js";
 import { kjorTettHull } from "./tett_hull.js";
@@ -97,6 +98,7 @@ async function main() {
 
   await kjorWorldBank(modus);
   await kjorImf(modus);
+  await kjorImfGdd(modus);
   await kjorTillegg(modus);
   await kjorOecdWhr(modus);
   await kjorTettHull(modus);
