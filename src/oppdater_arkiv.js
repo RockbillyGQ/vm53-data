@@ -8,6 +8,7 @@ import { kjorWorldBank } from "./hent_wb.js";
 import { kjorImf } from "./hent_imf.js";
 import { kjorImfGdd } from "./hent_gdd.js";
 import { kjorTillegg } from "./hent_tillegg.js";
+import { kjorEurostatGjeld } from "./hent_eurostat_gjeld.js";
 import { kjorOecdWhr } from "./hent_oecd_whr.js";
 import { kjorTettHull } from "./tett_hull.js";
 import { kjorSwf } from "./hent_swf.js";
@@ -102,6 +103,7 @@ async function main() {
   await kjorTillegg(modus);
   await kjorOecdWhr(modus);
   await kjorTettHull(modus);
+  await kjorEurostatGjeld(modus);
   await kjorSwf();
   await kjorWorld(modus);
 
