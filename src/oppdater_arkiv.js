@@ -7,6 +7,7 @@ import { hentAarstall } from "./verktoy.js";
 import { kjorWorldBank } from "./hent_wb.js";
 import { kjorImf } from "./hent_imf.js";
 import { kjorImfGdd } from "./hent_gdd.js";
+import { kjorGlobalFallback } from "./hent_global_fallback.js";
 import { kjorTillegg } from "./hent_tillegg.js";
 import { kjorEurostatGjeld } from "./hent_eurostat_gjeld.js";
 import { kjorOecdWhr } from "./hent_oecd_whr.js";
@@ -100,6 +101,7 @@ async function main() {
   await kjorWorldBank(modus);
   await kjorImf(modus);
   await kjorImfGdd(modus);
+  await kjorGlobalFallback(modus);
   await kjorTillegg(modus);
   await kjorOecdWhr(modus);
   await kjorTettHull(modus);
